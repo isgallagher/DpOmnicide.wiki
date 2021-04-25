@@ -4,14 +4,10 @@ Since Darkplaces material system are inspired by [http://icculus.org/gtkradiant/
 
 ## Chapters
 
-<font size=3>
 1. [Introduction](Darkplaces-material-system/Introduction)
 1. [Key Concepts](Darkplaces-material-system/Key-Concepts)
 1. [General Keywords](Darkplaces-material-system/General-Keywords)
 1. [Special Keywords](Darkplaces-material-system/Special-Keywords)
 1. [Stages](Darkplaces-material-system/Stages)
-</font>
 
-__NOTOC__
 [[Category:Darkplaces engine]]
-{{finished}}
