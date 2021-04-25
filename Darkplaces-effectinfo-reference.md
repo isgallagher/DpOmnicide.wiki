@@ -1,29 +1,44 @@
-{{TOCRIGHT}}
 EffectInfo is built-in scripting language to describe particle effects in DarkPlaces, it's pretty simple and contains basic scripting functions.
 
 Each effect can have several emitters which is defined in effectinfo.txt or maps/''mapname''_effectinfo.txt. Where mapname is a name of the map currently loaded (without path and extension).
 
-==General syntax==
+### General syntax
+---
 
-  // emitter 1
-  effect EFFECT_NAME
-  parm value
-  parm2 value
-  ...
-  
-  // emitter 2
-  effect EFFECT_NAME
-  parm value
-  parm2 value
-  ...
-  
-  // emitter for another effect
-  effect ANOTHER_EFFECT
-  parm value
-  parm2 value
-  ...
+  `// emitter 1`
 
-==Particle parameters==
+  `effect EFFECT_NAME`
+
+  `parm value`
+
+  `parm2 value`
+
+  `...`
+  
+
+  `// emitter 2`
+
+  `effect EFFECT_NAME`
+
+  `parm value`
+
+  `parm2 value`
+
+  `...`
+  
+
+  `// emitter for another effect`
+
+  `effect ANOTHER_EFFECT`
+
+  `parm value`
+
+  `parm2 value`
+
+  `...`
+
+### Particle parameters
+---
 
 '''effect <name>'''
 
@@ -162,7 +177,8 @@ Each effect can have several emitters which is defined in effectinfo.txt or maps
 
 &nbsp;&nbsp;&nbsp;Used to rotate particle, first 2 parms is start angle, other two are spin velocity.
 
-==Particles leaving decals==
+### Particles leaving decals
+---
 Particles can leave decals once hit something. For this behavior a special set of parms should be used. This section is unfinished, futher explanation is required.
 
 '''staincolor <min_color> <max_color>'''
@@ -185,7 +201,8 @@ Particles can leave decals once hit something. For this behavior a special set o
 
 &nbsp;&nbsp;&nbsp;Disables decal spawning and returns all parms to it's default values.
 
-==Dynamic lights==
+### Dynamic lights
+---
 Dynamic realtime lights could be placed in particle effects (useful for explosions) with this range of parms. This parms applied just like standart ones.
 
 '''lightradius <radius>'''
@@ -212,46 +229,48 @@ Dynamic realtime lights could be placed in particle effects (useful for explosio
 	
 &nbsp;&nbsp;&nbsp;Sets a numbered cubefilter for light, cubemap texture is cubemaps/<value>
 
-==Engine effect name ==
-Heres a list of effect names used by engine.
+### Engine effect name
+---
+Here's a list of effect names used by engine.
 
-: TE_GUNSHOT
-: TE_GUNSHOTQUAD
-: TE_SPIKE
-: TE_SPIKEQUAD
-: TE_SUPERSPIKE
-: TE_SUPERSPIKEQUAD
-: TE_WIZSPIKE
-: TE_KNIGHTSPIKE
-: TE_EXPLOSION
-: TE_EXPLOSIONQUAD
-: TE_TAREXPLOSION
-: TE_TELEPORT
-: TE_LAVASPLASH
-: TE_SMALLFLASH
-: TE_FLAMEJET
-: EF_FLAME
-: TE_BLOOD
-: TE_SPARK
-: TE_PLASMABURN
-: TE_TEI_G3
-: TE_TEI_SMOKE
-: TE_TEI_BIGEXPLOSION
-: TE_TEI_PLASMAHIT
-: EF_STARDUST
-: TR_ROCKET
-: TR_GRENADE
-: TR_BLOOD
-: TR_WIZSPIKE
-: TR_SLIGHTBLOOD
-: TR_KNIGHTSPIKE
-: TR_VORESPIKE
-: TR_NEHAHRASMOKE
-: TR_NEXUIZPLASMA
-: TR_GLOWTRAIL
-: SVC_PARTICLE
+* TE_GUNSHOT
+* TE_GUNSHOTQUAD
+* TE_SPIKE
+* TE_SPIKEQUAD
+* TE_SUPERSPIKE
+* TE_SUPERSPIKEQUAD
+* TE_WIZSPIKE
+* TE_KNIGHTSPIKE
+* TE_EXPLOSION
+* TE_EXPLOSIONQUAD
+* TE_TAREXPLOSION
+* TE_TELEPORT
+* TE_LAVASPLASH
+* TE_SMALLFLASH
+* TE_FLAMEJET
+* EF_FLAME
+* TE_BLOOD
+* TE_SPARK
+* TE_PLASMABURN
+* TE_TEI_G3
+* TE_TEI_SMOKE
+* TE_TEI_BIGEXPLOSION
+* TE_TEI_PLASMAHIT
+* EF_STARDUST
+* TR_ROCKET
+* TR_GRENADE
+* TR_BLOOD
+* TR_WIZSPIKE
+* TR_SLIGHTBLOOD
+* TR_KNIGHTSPIKE
+* TR_VORESPIKE
+* TR_NEHAHRASMOKE
+* TR_NEXUIZPLASMA
+* TR_GLOWTRAIL
+* SVC_PARTICLE
 
-==Console variables==
+### Console variables
+---
 {{cvar|r_drawparticles|toggle drawing of all particles}}
 {{cvar|r_drawparticles_drawdistance|set a maximal distance to draw particles at}}
 {{cvar|cl_particles_size|this will scale a size of all particles}}
