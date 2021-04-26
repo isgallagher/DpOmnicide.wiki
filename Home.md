@@ -4,7 +4,7 @@ Welcome to the Blood Wiki, an official development wiki of Blood Omnicide. Here 
 
 ### **The Wiki**
 * [Community portal](BloodWiki-Community-portal)
-* [Recent pages](BloodWiki-RecentPages)
+* [Recent pages](BloodWiki-Recent-Pages)
 ### Blood Omnicide General
 * [Goals & Features](Blood-Omnicide-goals-and-features)
 * [Complete feature list](Blood-Omnicide-complete-feature-list)
