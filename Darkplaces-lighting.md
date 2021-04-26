@@ -11,18 +11,18 @@ Textures are the base for lighting. Before starting to learn how lighting works,
 
 ### Chapters
 ---
-1. [Introduction](Darkplaces-lighting/Introduction)
-1. [Lighting model](Darkplaces-lighting/Lighting-model)
-1. [Special effects](Darkplaces-lighting/Special-effects)
-1. [Light sources](Darkplaces-lighting/Light-sources)
+1. [Introduction](Darkplaces-lighting-Introduction)
+1. [Lighting model](Darkplaces-lighting-Lighting-model)
+1. [Special effects](Darkplaces-lighting-Special-effects)
+1. [Light sources](Darkplaces-lighting-Light-sources)
 
 ### Appendix
 ---
-* [Additional options](Darkplaces-lighting/Additional-options)
+* [Additional options](Darkplaces-lighting-Additional-options)
 
 ### Recommended articles
 ---
 * [Lighting in game environments - the hows and whys](http://www.moddb.com/tutorials/lighting-in-game-environments-the-hows-and-whys)
 
 __NOTOC__
-[[Category:Darkplaces engine]]
+[Category:Darkplaces engine](Category-Darkplaces-engine)
