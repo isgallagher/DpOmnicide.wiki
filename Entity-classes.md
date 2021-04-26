@@ -1,32 +1,37 @@
 {{unfinished}}
-== Archetypes ==
+### Archetypes
+---
 Entity archetypes are defined in gamecode. It sets a common behavior of an entity class. A typical archetypes are: Monsters, Items, Spots, Triggerw etc.
-* [[item(entity)|Item]]
+* [Item](item(entity))
 * [[monster(entity)|Monster]]
 
-== Misc ==
+### Misc
+---
 * [[misc_gamemodel]]
 * [[info_teleport_destination]]
 
-== Submodels ==
+### Submodels
+---
 * [[func_gamemodel]]
 * [[func_train]]
-* [[func_group]]
+* [func_group](func_group)
 * [[func_wall]]
 * [[func_roof]]
 * [[func_areadisable]]
 
-== Items ==
-* [[item_heart]]
-* [[item_flay]]
-* [[item_implode]]
-* [[item_pentalich]]
-* [[item_antitoxin]]
-* [[item_slowtime]]
-* [[item_font]]
-* [[item_energybank]]
+### Items
+---
+* [item_heart](item_heart)
+* [item_flay](item_flay)
+* [item_implode](item_implode)
+* [item_pentalich](item_pentalich)
+* [item_antitoxin](item_antitoxin)
+* [item_slowtime](item_slowtime)
+* [item_font](item_font)
+* [item_energybank](item_energybank)
 
-== Triggers ==
+### Triggers
+---
 * [[trigger_multi]]
 * [[trigger_once]]
 * [[trigger_secret]]
@@ -37,7 +42,8 @@ Entity archetypes are defined in gamecode. It sets a common behavior of an entit
 * [[trigger_teleport]]
 * [[trigger_savegame]]
 
-== Zones ==
+### Zones
+---
 * [[zone_slick]]
 * [[zone_spikes]]
 * [[zone_exit]]
