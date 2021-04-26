@@ -1,6 +1,6 @@
-[[NSX | NSX file]] that store string translations in the form: ''string_id''=''translated_string''.
+[NSX file](NSX) that store string translations in the form: ''string_id''=''translated_string''.
 
-This files are only used in [[Translation | translation packs]].
+This files are only used in [translation packs](Translation).
 
 {{tip|Groups are used as prefixes for string ids to make code shorter.}}
 
