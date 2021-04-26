@@ -1,5 +1,3 @@
-# Category:Concept art
----
 This category holds concept art used by Blood Omnicide.
 
 Being community-supported project, Blood Omnicide uses concept art as 'cover-your-ideas' thing. There is artwork good enough to be used for production. Other arts can be used as inspiration to produce better artworks.
