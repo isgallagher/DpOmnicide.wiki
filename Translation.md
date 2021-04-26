@@ -2,7 +2,7 @@
 {{finished}}
 == Introduction ==
 
-Blood Omnicide support translation packs in the form of separate [[PK3 | PK3 files]]. This article will explain how to edit them, creating your own localization pack.
+Blood Omnicide support translation packs in the form of separate [PK3 files](PK3). This article will explain how to edit them, creating your own localization pack.
 
 Translation packs follows this rules:
 
