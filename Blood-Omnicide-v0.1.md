@@ -38,4 +38,4 @@
 ## Fixed bugs
 * [Beta 1 to Beta 2 fixes](Blood-Omnicide-v0.1-Beta1-Beta2)
 ## Plan
-* [Patch1](Blood-Omnicide-v0.1/0.1-0.11)
+* [Patch1](Blood-Omnicide-v0.1-0.1-0.11)
